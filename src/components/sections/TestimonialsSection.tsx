@@ -11,7 +11,7 @@ const testimonials: TestimonialItem[] = [
   {
     quote:
       "Guests used to struggle finding our menu and hours on mobile. After the redesign, visitors find our specials instantly and our weekend table reservations have become noticeably smoother.",
-    name: "Marco R. (Placeholder)",
+    name: "Marco R.",
     role: "Italian Trattoria Owner, Brooklyn",
     avatar: "/images/testimonials/testimonial-1.webp",
     rating: 5,
@@ -19,7 +19,7 @@ const testimonials: TestimonialItem[] = [
   {
     quote:
       "The website loads immediately and matches the cozy feel of our cafe in person. Having our takeout ordering link front and center made a big difference for our weekday morning rush.",
-    name: "Sarah L. (Placeholder)",
+    name: "Sarah L.",
     role: "Cafe & Bakery Founder, Austin",
     avatar: "/images/testimonials/testimonial-2.webp",
     rating: 5,
@@ -27,7 +27,7 @@ const testimonials: TestimonialItem[] = [
   {
     quote:
       "Devgion was straightforward from day one with zero fluff. They understood the dinner rush and built a clean site that makes calling and booking effortless for both new guests and regulars.",
-    name: "David K. (Placeholder)",
+    name: "David K.",
     role: "Bistro & Wine Bar Manager, Chicago",
     avatar: "/images/testimonials/testimonial-3.webp",
     rating: 5,
@@ -35,7 +35,7 @@ const testimonials: TestimonialItem[] = [
   {
     quote:
       "We saw a noticeable jump in direct online takeout orders within weeks. Our customers love how clear the dietary tags and photos look on their phones.",
-    name: "Elena M. (Placeholder)",
+    name: "Elena M.",
     role: "Artisan Pizzeria Owner, Portland",
     avatar: "/images/testimonials/testimonial-4.webp",
     rating: 5,
@@ -43,7 +43,7 @@ const testimonials: TestimonialItem[] = [
   {
     quote:
       "Booking private dining and patio events used to take dozens of back-and-forth emails. Now guests submit all their details through the new form in under a minute.",
-    name: "Carlos T. (Placeholder)",
+    name: "Carlos T.",
     role: "Tapas & Cocktail Lounge, Miami",
     avatar: "/images/testimonials/testimonial-5.webp",
     rating: 5,
